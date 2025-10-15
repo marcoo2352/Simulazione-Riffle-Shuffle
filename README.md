@@ -1,0 +1,1 @@
+Questo progetto simula il mescolamento di un mazzo di 8 carte tramite il metodo riffle shuffle.
